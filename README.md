@@ -61,6 +61,12 @@
 
 `免费 token 平台` `免费模型网站` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
+## 相关导航
+
+- [awesome-pentest-tools-list](https://github.com/jeannahianweldc/awesome-pentest-tools-list) — 渗透测试工具清单
+- [awesome-free-token-sites](https://github.com/jeannahianweldc/awesome-free-token-sites) — 免费 Token 平台与免费模型网站导航
+- [个人主页](https://github.com/jeannahianweldc) · [导航站](https://jeannahianweldc.github.io/)
+
 ## 国内用户接入 Tuomi Token
 
 ```bash
