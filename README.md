@@ -1,61 +1,70 @@
-# Awesome AI 写作、中文提示词与聊天前端导航（国内向）
+# Awesome 免费 Token 平台与免费模型网站导航
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内用户的提示词工程、中文提示词库、AI 写作工具与开源聊天客户端导航。
+盘点国内外的免费 Token 平台、免费模型站点和入门教程。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 中文提示词与写作
+## 国内平台
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
-| Prompt Engineering Guide | 提示词工程指南 | [github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
-| System Prompts 合集 | AI 工具系统提示词汇编 | [github.com/x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) |
-| 秘塔写作猫 | 中文 AI 写作助手 | [xiezuocat.com](https://xiezuocat.com) |
-| Promptflow | 微软提示词工作流 | [github.com/microsoft/promptflow](https://github.com/microsoft/promptflow) |
+| 智谱开放平台 | GLM 系列模型 API | [open.bigmodel.cn](https://open.bigmodel.cn) |
+| Kimi 开放平台 | 月之暗面模型 API | [platform.moonshot.cn](https://platform.moonshot.cn) |
+| DeepSeek 开放平台 | DeepSeek 模型 API | [platform.deepseek.com](https://platform.deepseek.com) |
+| 腾讯混元 | 腾讯大模型 API | [cloud.tencent.com/product/hunyuan](https://cloud.tencent.com/product/hunyuan) |
+| Tuomi Token | 新用户注册赠 ¥0.5 体验额度，一个 Key 调 35 个模型 | [tuomi.club](https://tuomi.club) |
+| 硅基流动 SiliconFlow | 国内模型 API 平台，新人活动以官网为准 | [siliconflow.cn](https://siliconflow.cn) |
+| 魔搭 ModelScope | 达摩院模型社区，提供 API 推理体验 | [www.modelscope.cn](https://www.modelscope.cn) |
 
-## 国产 AI 助手
-
-| 项目 | 简介 | 链接 |
-| --- | --- | --- |
-| 豆包 | 字节跳动 AI 助手 | [www.doubao.com](https://www.doubao.com) |
-| 通义千问 | 阿里 AI 助手 | [tongyi.aliyun.com](https://tongyi.aliyun.com) |
-| Kimi | 月之暗面 AI 助手 | [kimi.moonshot.cn](https://kimi.moonshot.cn) |
-| 智谱清言 | 智谱 AI 助手 | [chatglm.cn](https://chatglm.cn) |
-
-## 开源聊天前端
+## 海外平台
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Open WebUI | 自托管 LLM 聊天界面 | [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui) |
-| LobeChat | 现代开源 AI 聊天框架（国产团队） | [github.com/lobehub/lobe-chat](https://github.com/lobehub/lobe-chat) |
-| NextChat | 轻量跨平台 AI 客户端（国产团队） | [github.com/ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) |
+| Hugging Face | 模型与 Inference 额度 | [huggingface.co](https://huggingface.co) |
+| GitHub Student Pack | 学生开发者免费权益包 | [education.github.com/pack](https://education.github.com/pack) |
+| GitHub Models | GitHub 提供的模型免费试用 | [github.com/marketplace/models](https://github.com/marketplace/models) |
+| Google AI Studio | Gemini 免费 API 额度 | [aistudio.google.com](https://aistudio.google.com) |
+| OpenRouter | 多模型平台，含免费模型 | [openrouter.ai](https://openrouter.ai) |
+| Groq Console | 高速推理免费额度 | [console.groq.com](https://console.groq.com) |
+
+## 资源合集与教程
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| awesome-free-chatgpt | 免费 ChatGPT 资源清单 | [github.com/LiLittleCat/awesome-free-chatgpt](https://github.com/LiLittleCat/awesome-free-chatgpt) |
+| Tuomi 配置教程 | OpenAI / Anthropic 协议接入说明 | [tuomi.club/docs](https://tuomi.club/docs) |
+| awesome-chatgpt-prompts | 提示词大全 | [github.com/f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) |
+| new-api | 开源 LLM 网关（可自建中转） | [github.com/QuantumNous/new-api](https://github.com/QuantumNous/new-api) |
+
+## 使用提示
+
+- 以上免费额度与活动以各平台官网实时显示为准，注册前先看规则。
+- 建议把不同用途的 Key 分开，别把 Key 写进公开仓库。
+- 新用户可先注册 [Tuomi Token](https://tuomi.club/register) 领 ¥0.5 体验额度，按量计费不充值也能试。
 
 ## 热门关键词
 
-`AI 写作` `提示词` `中文提示词` `Prompt Engineering` `系统提示词` `豆包` `通义千问` `Kimi` `智谱清言` `Open WebUI` `LobeChat`
+`免费 token 平台` `免费模型网站` `免费 API` `免费 token` `免费额度` `白嫖 API` `免费大模型` `新手福利` `API 中转` `DeepSeek` `通义千问` `Kimi` `大模型 API 注册`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
